@@ -1,5 +1,3 @@
-import React from 'react'
-
 // Table wrapper (handles overflow)
 export const TableRenderer = ({ children }: any) => (
   <div className="my-4 w-full overflow-x-auto">
